@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica ARUC - Paz Interior con Mindfulness</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Lora:wght@400;600&family=Open+Sans:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Definición de la nueva paleta de colores para Tailwind */
+        .text-naranja-quemado { color: #D27E5A; }
+        .text-amarillo-dorado { color: #F5C77A; }
+        .text-crema { color: #FAF3E0; }
+        .text-blanco-transparente { color: rgba(255, 255, 255, 0.8); }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-image: url('fondo.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #FFFFFF; /* Texto principal en blanco para mejor contraste */
+        }
+        
+        h1, h2 {
+            font-family: 'Montserrat', sans-serif;
+        }
+        h3, h4 {
+            font-family: 'Lora', serif;
+        }
+
+        /* Sombra de texto general para párrafos y otros elementos */
+        .text-container {
+            text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.7);
+        }
+
+        /* Sombra más intensa y definida específicamente para los títulos para que resalten */
+        h1, h2, h3, h4 {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+        }
+
+        /* Ajustes para el pie de página y el reproductor de audio */
+        .footer-bg {
+            background-color: rgba(107, 42, 68, 0.8); /* Ciruela oscuro semi-transparente */
+            color: #FFF5E1;
+        }
+
+        audio::-webkit-media-controls-panel {
+            background-color: rgba(107, 42, 68, 0.8);
+            border-radius: 8px;
+        }
+        audio::-webkit-media-controls-play-button,
+        audio::-webkit-media-controls-mute-button {
+            background-color: #F5C77A;
+            border-radius: 50%;
+        }
+        audio::-webkit-media-controls-current-time-display,
+        audio::-webkit-media-controls-time-remaining-display {
+            color: #ffffff;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Reproductor de audio local. -->
+    <audio controls autoplay loop class="fixed bottom-4 right-4 w-72 z-50 rounded-lg shadow-lg backdrop-blur-sm bg-white/10">
+        <source src="Light.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <div class="text-container max-w-4xl mx-auto p-6 md:p-10">
+        
+        <!-- Encabezado -->
+        <header class="text-center mb-12">
+            <h1 class="text-3xl md:text-5xl font-bold text-naranja-quemado mb-4 tracking-tight">
+                ¿Sientes el Peso de la Ansiedad o la Tristeza?<br>Encuentra Paz Interior con Mindfulness
+            </h1>
+            <!-- Icono del Cerebro con Ondas de Calma -->
+            <div class="inline-block p-4 rounded-full shadow-md mb-4 bg-white/10">
+                <svg class="w-16 h-16 text-naranja-quemado" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.192 12.808a6 6 0 115.657 0m-5.657 0L12 15m-2.808-2.192a6 6 0 11-5.657-5.657m5.657 5.657L12 15m-2.808 2.192a6 6 0 115.657 0m-5.657 0L12 15m0-12a9 9 0 019 9c0 4.97-4.03 9-9 9s-9-4.03-9-9a9 9 0 019-9z"></path>
+                </svg>
+            </div>
+            <p class="text-lg md:text-xl max-w-2xl mx-auto font-semibold">
+                Cuando navegamos con ansiedad o tristeza, mindfulness te ofrece herramientas prácticas para encontrar un respiro y reconectar contigo.
+            </p>
+        </header>
+
+        <!-- Sección de los 3 Pasos ("Anclas de Conciencia") -->
+        <main class="space-y-10 mb-16">
+            
+            <!-- Paso 1 -->
+            <div class="p-6 md:p-8 rounded-xl shadow-lg border-2 border-naranja-quemado bg-black/20">
+                <div class="flex items-center space-x-4 mb-4">
+                    <!-- Número del paso -->
+                    <span class="text-3xl font-bold text-naranja-quemado">1</span>
+                    <!-- Icono de pulmones -->
+                    <svg class="w-12 h-12 text-naranja-quemado" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 21.085c2.251-1.233 4-3.513 4-6.085 0-3.313-2.687-6-6-6s-6 2.687-6 6c0 2.572 1.749 4.852 4 6.085m0 0V21m-4-10c0 2.213-1.787 4-4 4s-4-1.787-4-4"></path>
+                    </svg>
+                    <h3 class="text-2xl font-semibold text-naranja-quemado">Ancla tu Atención en la Respiración</h3>
+                </div>
+                <p class="text-base leading-relaxed text-blanco-transparente">
+                    Cuando te sientas abrumado/a, haz una pausa. Siente el aire entrar y salir. Observa cómo sube y baja tu abdomen. Solo por un minuto. Es tu refugio personal.
+                </p>
+            </div>
+
+            <!-- Paso 2 -->
+            <div class="p-6 md:p-8 rounded-xl shadow-lg border-2 border-naranja-quemado bg-black/20">
+                <div class="flex items-center space-x-4 mb-4">
+                    <span class="text-3xl font-bold text-naranja-quemado">2</span>
+                    <!-- Icono de Observación -->
+                    <svg class="w-12 h-12 text-naranja-quemado" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 12V3"></path>
+                    </svg>
+                    <h3 class="text-2xl font-semibold text-naranja-quemado">Observa tus Pensamientos y Emociones</h3>
+                </div>
+                <p class="text-base leading-relaxed text-blanco-transparente">
+                    Siente la ansiedad, la tristeza. Reconócelas sin juzgar, como nubes que pasan en el cielo. No eres tus pensamientos; solo los observas. Esto reduce su poder.
+                </p>
+            </div>
+
+            <!-- Paso 3 -->
+            <div class="p-6 md:p-8 rounded-xl shadow-lg border-2 border-naranja-quemado bg-black/20">
+                <div class="flex items-center space-x-4 mb-4">
+                    <span class="text-3xl font-bold text-naranja-quemado">3</span>
+                    <!-- Icono de los Sentidos -->
+                    <svg class="w-12 h-12 text-naranja-quemado" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="6" cy="6" r="2"></circle>
+                        <circle cx="12" cy="6" r="2"></circle>
+                        <circle cx="18" cy="6" r="2"></circle>
+                        <circle cx="6" cy="18" r="2"></circle>
+                        <circle cx="18" cy="18" r="2"></circle>
+                        <line x1="6" y1="6" x2="12" y2="12" stroke-width="1.5"></line>
+                        <line x1="12" y1="12" x2="18" y2="6" stroke-width="1.5"></line>
+                        <line x1="6" y1="6" x2="6" y2="18" stroke-width="1.5"></line>
+                        <line x1="18" y1="6" x2="18" y2="18" stroke-width="1.5"></line>
+                    </svg>
+                    <h3 class="text-2xl font-semibold text-naranja-quemado">Regresa al Momento Presente</h3>
+                </div>
+                <p class="text-base leading-relaxed text-blanco-transparente">
+                    ¿Qué ves, oyes, hueles, sientes ahora mismo? Conecta con tus sentidos. El sonido de la lluvia, el sabor de tu café, la textura de tu ropa. Aquí y ahora, hay paz.
+                </p>
+            </div>
+
+        </main>
+
+        <!-- Sección de Terapia Psicológica -->
+        <section id="terapia" class="bg-black/20 rounded-lg p-6 md:p-8 shadow-lg mb-12">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-6">Terapia Psicológica</h2>
+            <p class="mb-3 text-blanco-transparente">Para niños, adolescentes y adultos. Modalidad online o presencial.</p>
+            <p class="text-sm font-semibold text-blanco-transparente">Áreas: Violencia, Bullying, Estrés, Depresión, Impulsividad, Alimentación, Irritabilidad, Adolescencia, Personalidad y Autoestima.</p>
+        </section>
+
+        <!-- Cierre (Pie de Página) -->
+        <footer class="footer-bg p-8 text-center rounded-lg pb-20">
+            <h4 class="text-xl md:text-2xl font-semibold text-amarillo-dorado mb-4">
+                Tu bienestar importa. Mindfulness es un camino de autodescubrimiento y calma. ¡Empieza hoy a nutrir tu mente y espíritu!
+            </h4>
+            
+            <!-- Redes Sociales -->
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="https://fb.com/AlbertoAngelesPsi" target="_blank" class="hover:text-amarillo-dorado transition-colors duration-300">
+                    <i class="fab fa-facebook-f fa-2x"></i>
+                </a>
+                <a href="https://www.instagram.com/psi.albertoangeles/" target="_blank" class="hover:text-amarillo-dorado transition-colors duration-300">
+                    <i class="fab fa-instagram fa-2x"></i>
+                </a>
+                <a href="https://youtube.com/@AlbertoAngelesPsi" target="_blank" class="hover:text-amarillo-dorado transition-colors duration-300">
+                    <i class="fab fa-youtube fa-2x"></i>
+                </a>
+            </div>
+
+            <!-- Botón de WhatsApp -->
+            <a href="https://wa.me/527226540066?text=Hola,%20me%20gustaría%20pedir%20informes%20sobre%20tus%20servicios." target="_blank" class="inline-block bg-green-500 text-white font-bold py-3 px-6 rounded-full hover:bg-green-600 transition-colors duration-300 shadow-md mb-6 no-underline">
+                <i class="fab fa-whatsapp mr-2"></i> Pedir Informes por WhatsApp
+            </a>
+
+            <img src="logofinal.png" alt="Logo Clínica ARUC" class="mx-auto h-48 w-auto my-8">
+            
+            <p class="text-lg font-bold text-crema mb-2">
+                Licenciado en Psicología Alberto Ángeles<br>Psicología & Bienestar
+            </p>
+            
+            <p class="text-xs text-white/70 mt-6">
+                Obra: Luz Interior. Música de https://www.fiftysounds.com/es/
+            </p>
+        </footer>
+
+    </div>
+</body>
+</html>
